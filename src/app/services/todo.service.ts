@@ -1,12 +1,13 @@
 import { HttpClient } from "@angular/common/http";
 import { Todo } from "../models/todo.model";
 import { Injectable } from "@angular/core";
+import { environment } from "../../environments/environment";
 
 @Injectable({
   providedIn: 'root'
 })
 export class TodoService {
-  private readonly apiUrl = 'http://localhost:8080/ejemploservlets_war_exploded/tareas'
+  private readonly apiUrl = `${environment.apiUrl}/api/tareas`
 
   constructor(
     private http: HttpClient
